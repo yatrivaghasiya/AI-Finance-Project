@@ -1,0 +1,8 @@
+Finance/
+  src/
+    add-expense-form.tsx
+    ai-chatbot.tsx
+    dashboard.tsx
+    ...
+  tsconfig.json
+  index.html
